@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Kinopoisk → Mirrors
 // @namespace    https://github.com/x0cdn/kp
-// @version      1.1.0
+// @version      1.1.1
 // @description  Зеркала закреплены внизу страницы + авто-перезагрузка после поиска + компактная фиксированная шапка + по 50 карточек
 // @author       @x0cdn
 // @match        https://www.kinopoisk.ru/*
@@ -94,6 +94,7 @@
      { name: "MEN",          base: "https://kinopoisk.men" },
      { name: "LAT",          base: "https://kinopoisk.lat" },
      { name: "CFD",          base: "https://kinopoisk.cfd" },
+     { name: "kinokino.red", template: "https://www.kinokino.red/{type}/{id}/" },
      { name: "Kinopoisk.Film", template: "https://www.kinopoisk.film/{type}/{id}/" },
      { name: "Kinopoisk.One",  template: "https://www.kinopoisk.one/{type}/{id}/" },
      { name: "Rutube",         template: "https://rutube.ru/search/?query={title}" },
